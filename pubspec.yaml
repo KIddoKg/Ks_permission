@@ -1,0 +1,22 @@
+name: ks_permission
+description: Checks and asks for permissions, with no UI of its own. Each app declares only the permissions it uses.
+version: 0.1.0
+homepage: https://github.com/KIddoKg/Ks_permission
+publish_to: none
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.19.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  permission_handler: '>=11.3.1 <13.0.0'
+  device_info_plus: '>=10.0.0 <13.0.0'
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  permission_handler_platform_interface: ^4.2.0
+  plugin_platform_interface: ^2.1.0
